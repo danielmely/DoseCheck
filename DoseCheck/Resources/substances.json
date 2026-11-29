@@ -51095,5 +51095,302 @@
         "url": "https://www.fda.gov/media/163755/download"
       }
     ]
+  },
+  {
+    "aliases": [
+      "children's acetaminophen",
+      "childrens tylenol",
+      "tylenol suspension",
+      "infant tylenol"
+    ],
+    "isMedication": true,
+    "toxicMgPerKg": null,
+    "lethalMgPerKg": null,
+    "lethalBasis": null,
+    "guidanceDailyLimitMg": null,
+    "guidanceMaleMg": null,
+    "guidanceFemaleMg": null,
+    "guidanceMgPerKg": null,
+    "safeNote": "Use the label chart, by weight if possible. 160 mg per 5 mL: 24-35 lb 5 mL; 36-47 lb 7.5 mL; 48-59 lb 10 mL; 60-71 lb 12.5 mL; 72-95 lb 15 mL. Under 24 lb or under 2 years, ask a doctor.",
+    "toxicNote": "The label warns that severe liver damage may occur if a child takes more than 5 doses in 24 hours or takes it with other drugs containing acetaminophen.",
+    "lethalNote": "No fatal dose is established.",
+    "extras": null,
+    "measuredAs": "acetaminophen",
+    "verified": true,
+    "id": "childrens-tylenol",
+    "name": "Children's Tylenol",
+    "category": "Over-the-counter medications",
+    "servingName": "5 mL",
+    "servingMg": 160,
+    "notes": "The label says to repeat every 4 hours if needed, no more than 5 times in 24 hours, and not for more than 5 days unless a doctor directs. Use only the dosing cup that comes with it. In an overdose, call Poison Control right away.",
+    "sources": [
+      {
+        "title": "DailyMed: Children's Tylenol label (dosing chart)",
+        "url": "https://dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=a51c2deb-c703-4dc8-9255-8ac9fe635170&type=display"
+      },
+      {
+        "title": "DailyMed: Children's Tylenol drug facts",
+        "url": "https://dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=f6bbce1c-9790-4ca4-847f-579c594ffe0b&type=display"
+      },
+      {
+        "title": "DailyMed: Children's Tylenol liver warning",
+        "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=d8aa3b1a-5f63-49db-998c-35cd11bd733f"
+      }
+    ]
+  },
+  {
+    "aliases": [
+      "children's ibuprofen",
+      "childrens motrin",
+      "infant ibuprofen",
+      "motrin suspension"
+    ],
+    "isMedication": true,
+    "toxicMgPerKg": null,
+    "lethalMgPerKg": null,
+    "lethalBasis": null,
+    "guidanceDailyLimitMg": null,
+    "guidanceMaleMg": null,
+    "guidanceFemaleMg": null,
+    "guidanceMgPerKg": null,
+    "safeNote": "Use the label chart, by weight if possible. 100 mg per 5 mL: 24-35 lb 5 mL; 36-47 lb 7.5 mL; 48-59 lb 10 mL; 60-71 lb 12.5 mL; 72-95 lb 15 mL. Under 24 lb or under 2 years, ask a doctor.",
+    "toxicNote": "Ibuprofen may cause a severe allergic reaction, especially in people allergic to aspirin.",
+    "lethalNote": "No fatal dose is established.",
+    "extras": null,
+    "measuredAs": "ibuprofen",
+    "verified": true,
+    "id": "childrens-motrin",
+    "name": "Children's Motrin",
+    "category": "Over-the-counter medications",
+    "servingName": "5 mL",
+    "servingMg": 100,
+    "notes": "The label says to repeat every 6 to 8 hours if needed and not to use more than 4 times a day. Use only the enclosed dosing cup. The weight chart shown is the one on children's ibuprofen 100 mg per 5 mL labels.",
+    "sources": [
+      {
+        "title": "DailyMed: Children's Motrin drug facts",
+        "url": "https://dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?amp=&setid=9e1cdef7-921f-4163-869c-6c062e31c5bb&type=display"
+      },
+      {
+        "title": "DailyMed: Children's Motrin label",
+        "url": "https://dailymed.nlm.nih.gov/dailymed/getFile.cfm?setid=f2609308-17bf-4bcb-84b2-d17f3fd35958&type=pdf"
+      },
+      {
+        "title": "DailyMed: Children's ibuprofen 100 mg/5 mL dosing chart",
+        "url": "https://dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=7a6832f2-2d80-483c-bde3-e6cacb7c318a&type=display"
+      }
+    ]
+  },
+  {
+    "aliases": [
+      "castor oil laxative",
+      "ricinus oil"
+    ],
+    "isMedication": true,
+    "toxicMgPerKg": null,
+    "lethalMgPerKg": null,
+    "lethalBasis": null,
+    "guidanceDailyLimitMg": null,
+    "guidanceMaleMg": null,
+    "guidanceFemaleMg": null,
+    "guidanceMgPerKg": null,
+    "safeNote": "Label dose is a single daily dose: adults and children 12 and over 15 to 60 mL (1 to 4 tablespoons); children 2 to under 12, 5 to 15 mL (1 to 3 teaspoons). Under 2, consult a doctor.",
+    "toxicNote": "Do not use for longer than 1 week. Do not use when abdominal pain, nausea or vomiting are present. Frequent or prolonged use may lead to dependence on laxatives.",
+    "lethalNote": "No fatal dose is established.",
+    "extras": null,
+    "measuredAs": null,
+    "verified": true,
+    "id": "castor-oil",
+    "name": "Castor oil",
+    "category": "Over-the-counter medications",
+    "servingName": "mL",
+    "servingMg": 1000,
+    "notes": "Castor oil generally produces a bowel movement in 6 to 12 hours. Stop and ask a doctor for rectal bleeding or no bowel movement after use. Ask a health professional first if pregnant or breast-feeding.",
+    "sources": [
+      {
+        "title": "DailyMed: Castor oil drug facts (Vi-Jon)",
+        "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=b29775df-8470-4fe3-bee3-f0490ea6903f&audience=consumer"
+      },
+      {
+        "title": "DailyMed: Castor oil warnings and directions",
+        "url": "https://dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=22fbad2e-e9fa-46ba-8617-ad79483cbe9a&type=display"
+      },
+      {
+        "title": "DailyMed: Humco castor oil label",
+        "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=ccf25c1f-d8a2-49b9-8e09-88e6616c9ade"
+      }
+    ]
+  },
+  {
+    "aliases": [
+      "benadryl itch stopping cream",
+      "diphenhydramine cream",
+      "benadryl gel",
+      "topical diphenhydramine"
+    ],
+    "isMedication": true,
+    "toxicMgPerKg": null,
+    "lethalMgPerKg": null,
+    "lethalBasis": null,
+    "guidanceDailyLimitMg": null,
+    "guidanceMaleMg": null,
+    "guidanceFemaleMg": null,
+    "guidanceMgPerKg": null,
+    "safeNote": "Label: adults and children 2 and over, apply to the affected area no more than 3 to 4 times a day. Children under 2, ask a doctor.",
+    "toxicNote": "For external use only. Do not use on large areas of the body, or with any other product containing diphenhydramine, even one taken by mouth. If swallowed, get medical help or call Poison Control right away.",
+    "lethalNote": "No fatal dose is established.",
+    "extras": null,
+    "measuredAs": null,
+    "verified": true,
+    "id": "benadryl-cream",
+    "name": "Benadryl cream",
+    "category": "Over-the-counter medications",
+    "servingName": "gram",
+    "servingMg": 1000,
+    "notes": "Original strength is diphenhydramine 1% with zinc acetate 0.1%; extra strength is 2%. Ask a doctor before using on chicken pox or measles. Avoid contact with the eyes. Stop and ask a doctor if it does not improve in 7 days.",
+    "sources": [
+      {
+        "title": "DailyMed: Benadryl original strength cream",
+        "url": "https://dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=920c50cb-9bdd-4a36-bb3d-c2559db73327&type=display"
+      },
+      {
+        "title": "DailyMed: Benadryl extra strength cream label",
+        "url": "https://dailymed.nlm.nih.gov/dailymed/getFile.cfm?setid=a1c1b878-d58f-41ff-b7a8-477f28c52667&type=pdf"
+      },
+      {
+        "title": "MedlinePlus: Diphenhydramine topical",
+        "url": "https://medlineplus.gov/druginfo/meds/a601044.html"
+      }
+    ]
+  },
+  {
+    "aliases": [
+      "calamine",
+      "calamine and zinc oxide lotion"
+    ],
+    "isMedication": true,
+    "toxicMgPerKg": null,
+    "lethalMgPerKg": null,
+    "lethalBasis": null,
+    "guidanceDailyLimitMg": null,
+    "guidanceMaleMg": null,
+    "guidanceFemaleMg": null,
+    "guidanceMgPerKg": null,
+    "safeNote": "Shake well and apply as needed to dry the oozing and weeping of poison ivy, oak and sumac.",
+    "toxicNote": "For external use only. Do not get it in the eyes. If swallowed, get medical help or contact Poison Control right away.",
+    "lethalNote": "No fatal dose is established.",
+    "extras": null,
+    "measuredAs": null,
+    "verified": true,
+    "id": "calamine-lotion",
+    "name": "Calamine lotion",
+    "category": "Over-the-counter medications",
+    "servingName": "gram",
+    "servingMg": 1000,
+    "notes": "Common labels list calamine 8% and zinc oxide 8%. Stop and ask a doctor if the condition worsens or lasts more than 7 days.",
+    "sources": [
+      {
+        "title": "DailyMed: Calamine lotion label",
+        "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=326f3d80-c1bf-4cf0-a662-58e02ed7ee67&audience=consumer"
+      },
+      {
+        "title": "DailyMed: Calamine and zinc oxide lotion",
+        "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=571083ce-cd35-a638-e063-6394a90ae4c7"
+      },
+      {
+        "title": "DailyMed: Calamine lotion label (NuCare)",
+        "url": "https://dailymed.nlm.nih.gov/dailymed/getFile.cfm?setid=66e98554-e158-a519-e053-2a91aa0a6783&type=pdf"
+      }
+    ]
+  },
+  {
+    "aliases": [
+      "children's triaminic",
+      "triaminic cold and cough",
+      "triacting",
+      "children's cold and cough syrup"
+    ],
+    "isMedication": true,
+    "toxicMgPerKg": null,
+    "lethalMgPerKg": null,
+    "lethalBasis": null,
+    "guidanceDailyLimitMg": null,
+    "guidanceMaleMg": null,
+    "guidanceFemaleMg": null,
+    "guidanceMgPerKg": null,
+    "safeNote": "Children's daytime cold and cough syrups labeled to compare to Triaminic say: ages 6 to under 12, 10 mL every 4 hours; ages 4 to under 6, 5 mL every 4 hours; under 4, do not use. No more than 6 doses in 24 hours.",
+    "toxicNote": "FDA says children under 2 should not be given cough and cold products with a decongestant or antihistamine because convulsions, rapid heart rates and death have been reported.",
+    "lethalNote": "No fatal dose is established.",
+    "extras": null,
+    "measuredAs": null,
+    "verified": false,
+    "id": "triaminic",
+    "name": "Triaminic",
+    "category": "Over-the-counter medications",
+    "servingName": "5 mL",
+    "servingMg": 5,
+    "notes": "These doses come from labels of store-brand products that say they are the same as Children's Triaminic Day Time Cold & Cough. Check the label of the product you actually have. Nighttime versions contain diphenhydramine, so do not combine them with other diphenhydramine products.",
+    "sources": [
+      {
+        "title": "DailyMed: Children's daytime cold and cough drug facts (compare to Triaminic)",
+        "url": "https://dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=8656aa2e-9546-4de4-9ecc-ce99bf903333&type=display"
+      },
+      {
+        "title": "DailyMed: Triacting daytime cold cough label",
+        "url": "https://dailymed.nlm.nih.gov/dailymed/getFile.cfm?setid=8656aa2e-9546-4de4-9ecc-ce99bf903333&type=pdf"
+      },
+      {
+        "title": "FDA: Use caution when giving cough and cold products to kids",
+        "url": "https://www.fda.gov/drugs/safe-use-over-counter-otc-medicines-children/use-caution-when-giving-cough-and-cold-products-kids"
+      },
+      {
+        "title": "DailyMed: Children's nighttime cold and cough (diphenhydramine)",
+        "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=61980e57-5b94-4ae2-8e08-848749e4abcd&audience=consumer"
+      }
+    ]
+  },
+  {
+    "aliases": [
+      "baby gripe water",
+      "infant gripe water",
+      "colic water"
+    ],
+    "isMedication": false,
+    "toxicMgPerKg": null,
+    "lethalMgPerKg": null,
+    "lethalBasis": null,
+    "guidanceDailyLimitMg": null,
+    "guidanceMaleMg": null,
+    "guidanceFemaleMg": null,
+    "guidanceMgPerKg": null,
+    "safeNote": "Gripe water is not an FDA-approved drug. Ask your child's doctor before giving it to an infant.",
+    "toxicNote": "FDA warned in 2025 that a maker received reports of infants choking, stopping breathing and being hospitalized after Gripe Water Original. FDA tests of one recalled lot found ethanol, methanol and isopropanol.",
+    "lethalNote": "No fatal dose is established.",
+    "extras": null,
+    "measuredAs": null,
+    "verified": false,
+    "id": "gripe-water",
+    "name": "Gripe water",
+    "category": "Over-the-counter medications",
+    "servingName": "mL",
+    "servingMg": 1000,
+    "notes": "Past FDA actions include a 2007 warning about Cryptosporidium in one brand and a 2019 recall for an undissolved ingredient. Products vary by brand, and some are sold as homeopathic or as dietary supplements.",
+    "sources": [
+      {
+        "title": "FDA: Warning letter to M.O.M. Enterprises (2025)",
+        "url": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/mom-enterprises-llc-698651-04222025"
+      },
+      {
+        "title": "FDA: Babies' Magic Tea gripe water recall",
+        "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/pacific-health-sciences-voluntarily-recalls-one-lot-babies-magic-tea-brand-baby-sleep-gripe-water"
+      },
+      {
+        "title": "FDA: Kingston Pharma gripe water recall",
+        "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/kingston-pharma-llc-issues-voluntary-recall-all-lots-dgtm-baby-gripe-water-due-undissolved"
+      },
+      {
+        "title": "DailyMed: Gripe water label (homeopathic)",
+        "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=45ade734-f446-4370-e054-00144ff88e88"
+      }
+    ]
   }
 ]

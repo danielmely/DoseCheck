@@ -370,43 +370,8 @@
   "category": "Herbal & dietary supplements"
  },
  {
-  "id": "castor-oil",
-  "name": "Castor oil",
-  "category": "Over-the-counter medications"
- },
- {
   "id": "fiber-gummies",
   "name": "Fiber gummies",
-  "category": "Over-the-counter medications"
- },
- {
-  "id": "benadryl-cream",
-  "name": "Benadryl cream",
-  "category": "Over-the-counter medications"
- },
- {
-  "id": "calamine-lotion",
-  "name": "Calamine lotion",
-  "category": "Over-the-counter medications"
- },
- {
-  "id": "triaminic",
-  "name": "Triaminic",
-  "category": "Over-the-counter medications"
- },
- {
-  "id": "children-s-tylenol",
-  "name": "Children's Tylenol",
-  "category": "Over-the-counter medications"
- },
- {
-  "id": "children-s-motrin",
-  "name": "Children's Motrin",
-  "category": "Over-the-counter medications"
- },
- {
-  "id": "gripe-water",
-  "name": "Gripe water",
   "category": "Over-the-counter medications"
  },
  {
